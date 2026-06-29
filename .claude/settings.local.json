@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/namitjainfolder/**)",
+      "Bash(find /Users/namitjainfolder -name \"node\" -type f 2>/dev/null | grep -v \"node_modules\" | head -5 *)",
+      "Read(//usr/**)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:5174)"
+    ]
+  }
+}
